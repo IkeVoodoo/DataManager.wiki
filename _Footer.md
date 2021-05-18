@@ -1,1 +1,1 @@
-Quick links: [Home](https://github.com/IkeVoodoo/DataManager/wiki/Home)
+Quick links: [[Home]](https://github.com/IkeVoodoo/DataManager/wiki/Home)
