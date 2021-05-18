@@ -15,7 +15,7 @@ Click on the "Libraries" tab and select "Add External Jars" (If the library is n
 Navigate to the location of the library.
 Click "Apply" then "Ok"
 
-## Usage
+## Basic Usage
 Now that you have the library, we are ready to start using it!
 
 I am assuming that you know how to use java and you know how to create packages and classes.
@@ -62,3 +62,12 @@ Hello! I am some text :D
 90
 true
 ```
+
+To save the DataObject, simply call:
+
+`DataManager.saveData(data, "Path_To_Your_File");`
+
+## Other topics
+- [Introduction to DataFragments](https://github.com/IkeVoodoo/DataManager/wiki/DataFragments/)
+- [Introduction to DataTypes](https://github.com/IkeVoodoo/DataManager/wiki/Data-Types/)
+- [Docs](https://github.com/IkeVoodoo/DataManager/wiki/docs/)
