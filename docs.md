@@ -1,1 +1,4 @@
-- [test](https://github.com/IkeVoodoo/DataManager/wiki/docs/test)
+[[menu.main]]
+    name = "Design"
+    weight = 20
+    url = "/design/"
