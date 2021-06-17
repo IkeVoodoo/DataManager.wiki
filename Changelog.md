@@ -1,6 +1,6 @@
 Welcome to the changelogs, here you can find a full list of changelogs (from version v0.0.3-pre and onwards)
 
-## Latest Changelog (V0.0.4-PRE-EXP)
+V0.0.4-PRE-EXP
 
 - Added ">" operator, "<" operator and "=" operator. Currently they do not return booleans.
 - Added square brackets and curly brackets to the ExpressionCalculator.
